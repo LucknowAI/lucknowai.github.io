@@ -2,7 +2,7 @@
 
 Source of [lucknowai.github.io](https://lucknowai.github.io), the website of Lucknow AI Labs, Chapter 1 of [UPAI Labs](https://upailabs.org).
 
-It is a [Jekyll](https://jekyllrb.com/) site using the [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (version 0.6.2; its files are in `_layouts`, `_includes` and `_sass`). GitHub Pages builds and publishes it automatically from the `main` branch.
+It is a [Jekyll](https://jekyllrb.com/) site using the [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (version 0.6.2; its files are in `_layouts`, `_includes` and `_sass`). GitHub Pages builds and publishes it automatically from the `main` branch—no Node or React build step is used.
 
 ## Run it on your computer
 

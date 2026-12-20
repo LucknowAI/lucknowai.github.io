@@ -50,8 +50,8 @@ active:
     extra_short: Speech-to-text
     updated: Nov 2026
     summary: >-
-      Building data and tools for Awadhi, a language of about 38 million
-      speakers. The website tells the story of the language and asks Awadhi
+      Building data and tools for Awadhi, the mother tongue of about 3.85
+      million people in India (Census 2011). The website tells the story of the language and asks Awadhi
       speakers to record sentences for speech AI.
 
   - name: Bridge

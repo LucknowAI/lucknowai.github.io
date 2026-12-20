@@ -34,7 +34,7 @@ In our paper reading sessions, members read a recent machine learning paper and 
 
 ## The Awadhi language project
 
-Awadhi has about 38 million speakers, but it is a low-resource language: there is little data or software for it. We are collecting Awadhi text and speech, and working on speech-to-text for the language.
+Awadhi is the mother tongue of about 3.85 million people in India (Census 2011), but it is a low-resource language: there is little data or software for it. We are collecting Awadhi text and speech, and working on speech-to-text for the language.
 
 - **Help build the dataset:** if you speak Awadhi, record a few sentences on the [Awadhi website](https://awadhi-language.vercel.app/).
 - **Code:** [Awadhi website](https://github.com/LucknowAI/Awadhi) and [Awadhi speech-to-text](https://github.com/LucknowAI/Awadhi-STT) on GitHub.

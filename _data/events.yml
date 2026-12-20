@@ -187,7 +187,7 @@
   type: hackathon
   format: offline
   venue: SR Group of Institutions, Lucknow
-  organisers: Starkseek, with Lucknow AI Labs, CIC Lucknow and UMAGA Edutech
+  organisers: StarkSeek, with Lucknow AI Labs, CIC Lucknow and UMAGA Edutech
   recap: /events/2025-04-05-hack4bihar/
 
 - date: "2025-04-06"
@@ -241,20 +241,21 @@
 - date: "2025-08-13"
   title: "Cloud series: end-to-end AI app development with Gemini and RAG"
   type: workshop
-  organisers: Partner event, with AI Community Lucknow
-  link: https://www.commudle.com/communities/tfug-lucknow/events
+  organisers: GDG Lucknow, with AI Community Lucknow
+  link: https://www.commudle.com/communities/gdg-lucknow/events/cloud-end-to-end-ai-app-dev-gemini-pro-rag-google-cloud-live-demo
 
 - date: "2025-08-24"
   title: "Cloud series: backend logic with Firebase Cloud Functions"
   type: workshop
-  organisers: Partner event, with AI Community Lucknow
-  link: https://www.commudle.com/communities/tfug-lucknow/events
+  organisers: GDG Lucknow, with AI Community Lucknow
+  link: https://www.commudle.com/communities/gdg-lucknow/events/cloud-from-frontend-to-full-power-add-backend-logic-with-firebase-cloud-functions
 
 - date: "2025-09-06"
   title: "Cloud series: Cloud 101, local to global"
   type: workshop
-  organisers: Partner event, with AI Community Lucknow
-  link: https://www.commudle.com/communities/tfug-lucknow/events
+  format: online
+  organisers: GDG Lucknow, with AI Community Lucknow
+  link: https://www.commudle.com/communities/gdg-lucknow/events/cloud-101-local-to-global
 
 - date: "2025-09-22"
   title: "ML Study Jam, session 1: prompt engineering for everyone"
@@ -325,7 +326,7 @@
   link: https://www.commudle.com/communities/upai-labs/events
 
 - date: "2026-03-15"
-  title: "ML paper reading, session 1: a survey of AI agent protocols"
+  title: "ML paper reading, series 2, session 1: a survey of AI agent protocols"
   type: paper-reading
   organisers: UPAI Labs, with AI Community Lucknow
   link: https://www.commudle.com/communities/upai-labs/events
@@ -333,8 +334,8 @@
 - date: "2026-03-28"
   title: Product Builders Day Lucknow
   type: summit
-  organisers: Partner event, with UPAI Labs and AI Community Lucknow
-  link: https://www.commudle.com/communities/upai-labs/events
+  organisers: GDG Lucknow, with UPAI Labs and AI Community Lucknow
+  link: https://www.commudle.com/communities/gdg-lucknow/events/product-builders-day-lucknow
 
 - date: "2026-04-15"
   title: "CodeForge: Build with AI at SRMCEM"

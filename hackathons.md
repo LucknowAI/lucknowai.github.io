@@ -37,7 +37,7 @@ Hackathons are where our members turn what they learn at meetups and study jams 
 
 ## Hack-e-Awadh
 
-Hack-e-Awadh is Lucknow AI Labs' own offline hackathon. The 2026 edition, on 26 September, received about 120 submissions, and 20 teams reached the finals. Since then, finalist teams have been sharing their ideas on social media, and Lucknow AI Labs has been posting reflections on each one.
+Hack-e-Awadh is Lucknow AI Labs' own offline hackathon. The 2026 edition, on 26 September, received 615 applications from 238 teams and 120 idea submissions, and 17 teams reached the final round. Since then, finalist teams have been sharing their ideas on social media, and Lucknow AI Labs has been posting reflections on each one.
 
 ## Want to take part, mentor or sponsor?
 

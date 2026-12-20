@@ -53,7 +53,7 @@ Abhishek joined soon after and shared the vision from the start. He wanted to co
 | May 2024 | [Hack to Crack 1.0](/events/2024-05-23-hack-to-crack/), a 24-hour hackathon, and the [Gen AI Awadh Summit](/events/2024-05-25-genai-awadh-summit/) |
 | October 2024 | Regular ML paper reading sessions begin with AI Community Lucknow |
 | March 2025 | UPAI Labs Foundation incorporated as a Section 8 company; Lucknow AI Labs becomes its first chapter |
-| September 2026 | [Hack-e-Awadh](/hackathons/), our own offline hackathon, with about 120 submissions and 20 finalist teams |
+| September 2026 | [Hack-e-Awadh](/hackathons/), our own offline hackathon, with 615 applications, 120 idea submissions and 17 teams in the final round |
 
 The full list is on the [Events](/events/) page.
 

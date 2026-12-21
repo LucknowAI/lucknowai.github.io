@@ -15,7 +15,7 @@ jobs:
   build-and-check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: ruby/setup-ruby@v1
         with:
@@ -78,6 +78,13 @@ jobs:
             Dir["_site/**/*.html"].each do |f|
               text = File.read(f)
               errors << "Liquid error in #{f}" if text.include?("Liquid error") || text.include?("Liquid syntax error")
+              next if text.include?(%q(http-equiv="refresh"))
+              page = f.sub("_site", "")
+              h1 = text.scan(/<h1[\s>]/).size
+              errors << "#{page} has #{h1} H1 headings; each page needs exactly one" if h1 != 1
+              text.scan(/<script[^>]+src="(https?:[^"]+)"/).flatten.each do |url|
+                errors << "#{page} loads a script from another site: #{url}"
+              end
             end
 
             puts "Past events in data: #{past}; rows on Events page: #{rows}"
@@ -104,7 +111,7 @@ jobs:
 
       - name: Upload the built site (download it from the run summary to preview)
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: built-site
           path: _site

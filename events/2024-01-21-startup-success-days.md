@@ -5,16 +5,16 @@ parent: "2024 events"
 grand_parent: Events
 nav_order: -20240121
 permalink: /events/2024-01-21-startup-success-days/
-description: "Startup Success Days India 2023 in Lucknow, 21 January 2024."
+description: "Startup Success Days India in Lucknow, 21 January 2024."
 redirect_from:
   - "/docs/layout/Events & Meetups/21-Jan-24-Startup_Success_days_GdgLko/"
 ---
 
-## Startup Success Days India 2023
+## Startup Success Days India
 
 ### Summary:
 
-Startup Success Days India 2023, organized by GDG Lucknow in partnership with TFUG Lucknow, was a pivotal event held at
+Startup Success Days India, organized by GDG Lucknow in partnership with TFUG Lucknow, was a pivotal event held at
 Club Orchid, Lucknow. This event series was crafted to unite Founders, Developers, Mentors, VCs, Industry leaders,
 Googlers, and enthusiasts to discuss and share insights on the forefront of technological innovation, with a special
 focus on Generative AI, Google Cloud, Google Maps, Android, Web3, and Language Solutions.
@@ -76,7 +76,7 @@ focus on Generative AI, Google Cloud, Google Maps, Android, Web3, and Language S
 ### Conclusion
 
 The event concluded with closing remarks, reflected on the day's learnings and encouraged participants to continue
-exploring and innovating with the tools and knowledge shared. Startup Success Days India 2023 was not just a conference;
+exploring and innovating with the tools and knowledge shared. Startup Success Days India was not just a conference;
 it was a beacon for startups and technologists, highlighting the importance of collaboration, continuous learning, and
 technological advancement. Special thanks were extended to all speakers, for invaluable contributions, and to the
 organizing teams of GDG and TFUG Lucknow for making this event a resounding success. This daylong journey through

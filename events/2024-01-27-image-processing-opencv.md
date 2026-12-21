@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/27-Jan-2024-Image_Processing_and_OpenCV_Webinar/"
 ---
 
-## AI/ML Community Meetup Event
+# AI/ML Community Meetup Event
 
-### Summary :
+## Summary
 
 All notable discussions and insights from the AI/ML community event are documented here.
 

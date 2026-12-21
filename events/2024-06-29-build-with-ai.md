@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/29-Jun-2024 Build with AI/"
 ---
 
-## Build with AI
+# Build with AI
 
-### Summary:
+## Summary
 
 The "Build with AI" event series, hosted by Google Developer Groups, was an immersive two-day experience designed to equip developers with the latest AI tools and integration techniques. Held on June 29 and 30, 2024, the event featured a range of sessions from industry experts, hands-on workshops, and interactive discussions. Here’s a detailed overview of the event highlights and key takeaways.
 

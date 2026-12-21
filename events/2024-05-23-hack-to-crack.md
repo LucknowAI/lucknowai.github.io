@@ -10,6 +10,8 @@ redirect_from:
   - "/docs/layout/Events & Meetups/23-24-May-2024-Hack-To-Crack-1/"
 ---
 
+# Hack to Crack 1.0
+
 AI/ML Community Event - Summary :
 
 {: .note }

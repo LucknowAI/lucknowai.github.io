@@ -1,8 +1,8 @@
-# An Ultimate Compilation of AI Resources for Mathematics, Machine Learning and Deep Learning
+### An Ultimate Compilation of AI Resources for Mathematics, Machine Learning and Deep Learning
 
-## _Knowledge Not Shared is wasted. - Clan Jacobs_
+#### _Knowledge Not Shared is wasted. - Clan Jacobs_
 
-### This collection is a compilation of Excellent ML and DL Tutorials created by the people below
+##### This collection is a compilation of Excellent ML and DL Tutorials created by the people below
 
 - [Andrej Karpathy blog](http://karpathy.github.io/)
 - [Brandon Roher](https://e2eml.school/blog.html)
@@ -17,7 +17,7 @@
 - [Alexander Amini](https://www.youtube.com/user/Zan560)
 - [The Coding Train](https://www.youtube.com/user/shiffman)
 - [Christopher Olah](https://colah.github.io/)
-## Communities to Follow
+#### Communities to Follow
 
 - [AI Coimbatore](https://www.meetup.com/AICoimbatore/) *Join here*🔗⬇️
   - [Telegram : For Daily Updates](https://t.me/joinchat/MmtTDRUcEqIuAPpr6Ph0Jw)
@@ -26,7 +26,7 @@
   - [Meetup : TFUGCbe](https://www.meetup.com/TFUGCbe/)
   - [Facebook : TFUGCbe](https://www.facebook.com/groups/2425901487658992/)
 
-## This Repo is Created and Maintained by
+#### This Repo is Created and Maintained by
 
 _Navaneeth Malingan_
 
@@ -39,7 +39,7 @@ _Navaneeth Malingan_
 </a>
 <br/>
 
-## Why Data Science and how to get started?
+#### Why Data Science and how to get started?
 
 - [🖥️ HOW TO GET STARTED WITH MACHINE LEARNING!](https://www.youtube.com/watch?v=I74ymkoNTnw)
 - [How to Build a Meaningful Career in Data Science](https://www.datacamp.com/community/blog/how-to-build-a-meaningful-career-in-data-science)
@@ -48,17 +48,17 @@ _Navaneeth Malingan_
 - [5 Beginner Friendly Steps to Learn Machine Learning and Data Science with Python](https://www.mrdbourke.com/5-beginner-friendly-steps-to-learn-machine-learning/)
 
 
-## Intro to ML
+#### Intro to ML
 
 - [Luis Serrano: A Friendly Introduction to Machine Learning](https://www.youtube.com/watch?v=IpGxLWOIZy4)
 - [StatQuest: A Gentle Introduction to Machine Learning](https://www.youtube.com/watch?v=Gv9_4yMHFhI)
 - [Machine Learning For Everyone](https://vas3k.com/blog/machine_learning/) _Summarize's Machine Learning algorithms and their applications in simple words with real-world examples._
 
-## Anyone can do Machine Learning
+#### Anyone can do Machine Learning
 
 - [Teachable Machine](https://teachablemachine.withgoogle.com/) _Train a computer to recognize your own images, sounds, & poses. A fast, easy way to create machine learning models for your sites, apps, and more – no expertise or coding required._
 
-## MOOCs
+#### MOOCs
 
 - [Machine Learning by Andrew Ng, Stanford](https://www.coursera.org/learn/machine-learning) _IMDB 10/10 LOL :P_
 - [Datacamp : Data Engineer with Python](https://www.datacamp.com/tracks/data-engineer-with-python)
@@ -70,7 +70,7 @@ _Navaneeth Malingan_
 - [Practical Deep Learning for Coders, v3](https://course.fast.ai/)
 - [FastAI](https://www.fast.ai/)
 
-## Courses from Top Universities
+#### Courses from Top Universities
  - ### Stanford University
   - [CS221 - Artificial Intelligence: Principles and Techniques by Percy Liang and Dorsa Sadigh](https://www.youtube.com/playlist?list=PLoROMvodv4rOca_Ovz1DvdtWuz8BfSWL2)
   - [CS229 - Machine Learning by Andrew Ng](https://www.youtube.com/playlist?list=PLoROMvodv4rMiGQp3WXShtMGgzqpfVfbU)
@@ -98,16 +98,16 @@ _Navaneeth Malingan_
   - [COMP M050 Reinforcement Learning by David Silver](https://www.youtube.com/watch?v=2pWv7GOvuf0)
 
 
-## YouTube ML Playlists
+#### YouTube ML Playlists
 
 - [Machine Learning by StatQuest with Josh Starmer](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF)
 - [Intelligence and Learning by The Coding Train](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6YJ3XfHhT2Mm4Y5I99nrIKX)
 
-## Machine Learning Glossary
+#### Machine Learning Glossary
 
 - [This glossary defines general machine learning terms in a variety of domains, as well as terms specific to TensorFlow.](https://developers.google.com/machine-learning/glossary)
 
-## Machine Learning Fundamentals _(These terms will be often used in the below algorithms)_
+#### Machine Learning Fundamentals _(These terms will be often used in the below algorithms)_
 
 - [Bias and Variance](https://www.youtube.com/watch?v=EuBBz3bI-aA)
 - [Cross Validation](https://www.youtube.com/watch?v=fSytzGwwBVw)
@@ -125,7 +125,7 @@ _Navaneeth Malingan_
 - [Glossary: Machine Learning](https://github.com/nature-of-code/NOC-S17-2-Intelligence-Learning/wiki/Glossary:-Machine-Learning)
 - [Looking at R-Squared](https://medium.com/@erika.dauria/looking-at-r-squared-721252709098)
 
-## Math
+#### Math
 
 - [Mathematics for Machine Learning](https://nivu.me/posts/mathematics-for-machine-learning/) _In this post I have compiled great e-resources (MOOC, YouTube Lectures, Books) for learning Mathematics for Machine Learning._
 - [Mathematics for Machine Learning - Book](https://mml-book.github.io/) One great book for all things math for machine learning. (free eBook) 
@@ -138,13 +138,13 @@ _Navaneeth Malingan_
 - [New fast.ai course: Computational Linear Algebra](https://www.fast.ai/2017/07/17/num-lin-alg/)
 - [Linear Algebra Book](http://www.deeplearningbook.org/contents/linear_algebra.html)
 
-## Python
+#### Python
 
 - [Python Programming Tutorials by Socratica](https://www.youtube.com/watch?v=bY6m6_IIN94&list=PLi01XoE8jYohWFPpC17Z-wWhPOSuh8Er-)▶️
 - [Python Tutorial by w3schools](https://www.w3schools.com/python/)📙
 - [Learning Python Programming](https://www.scaler.com/topics/python/)📙
 
-## Numpy
+#### Numpy
 
 - [A Visual Intro to NumPy and Data Representation](https://jalammar.github.io/visual-numpy/)
 - [CS231n : Python Numpy Tutorial](http://cs231n.github.io/python-numpy-tutorial/#numpy)
@@ -159,14 +159,14 @@ _Navaneeth Malingan_
 - [NumPy Tutorial: Data analysis with Python](https://www.dataquest.io/blog/numpy-tutorial-python/)
 - [Deep Learning Prerequisites: The Numpy Stack in Python](https://www.youtube.com/playlist?list=PLxgDUj5eygKmlhteKFiXIIhdqmdD2TwVM)▶️
 
-## Pandas
+#### Pandas
 
 - [A Gentle Visual Intro to Data Analysis in Python Using Pandas](https://jalammar.github.io/gentle-visual-intro-to-data-analysis-python-pandas/)
 - [Data analysis in Python with pandas by Data School](https://www.youtube.com/watch?v=yzIMircGU5I&list=PL5-da3qGB5ICCsgW1MxlZ0Hq8LL5U3u9y)▶️
 - [Best practices with pandas by Data School](https://www.youtube.com/watch?v=hl-TGI4550M&list=PL5-da3qGB5IBITZj_dYSFqnd_15JgqwA6)▶️
 - [Python Pandas Tutorial: A Complete Introduction for Beginners](https://www.learndatasci.com/tutorials/python-pandas-tutorial-complete-introduction-for-beginners/)
 
-## Machine Learning YouTube Playlists
+#### Machine Learning YouTube Playlists
 
 - [CodeBasics: Machine Learning Tutorial Python](https://www.youtube.com/watch?v=gmvvaobm7eQ&list=PLeo1K3hjS3uvCeTYTeyfe0-rN5r8zn9rw)▶️
 - [StatQuest: Machine Learning](https://www.youtube.com/playlist?list=PLblh5JKOoLUICTaGLRoHQDuF_7q2GfuJF)▶️
@@ -175,26 +175,26 @@ _Navaneeth Malingan_
 - [Machine Learning Tutorial in Python](https://www.youtube.com/playlist?list=PL9ooVrP1hQOHUfd-g8GUpKI3hHOwM_9Dn)▶️
 - [deeplizard: Machine Learning & Deep Learning Fundamentals](https://www.youtube.com/playlist?list=PLZbbT5o_s2xq7LwI2y8_QtvuXZedL6tQU)▶️
 
-## ML, DL Visual Explainers
+#### ML, DL Visual Explainers
 
 - [MLU-EXPLAIN](https://mlu-explain.github.io/)
 - [CNN Explainer](https://poloclub.github.io/cnn-explainer/)
 
 _Note: Below you can find the best lectures for popular Machine Learning Algorithms_
 
-## Linear Regression
+#### Linear Regression
 
 - [Linear Regression: A friendly introduction by Luis Serrano](https://www.youtube.com/watch?v=wYPUhge9w5c)▶️
 - [Statistics 101: Linear Regression, The Very Basics](https://www.youtube.com/watch?v=ZkjP5RJLQF4)▶️
 - [Regression Line Fitting Playground](https://phet.colorado.edu/sims/html/least-squares-regression/latest/least-squares-regression_en.html)
 - [Regression Curve Fitting Playground](https://phet.colorado.edu/sims/html/curve-fitting/latest/curve-fitting_all.html)
 
-## Logistic Regression
+#### Logistic Regression
 
 - Linear Regression vs Logistic Regression | Data Science Training | [Edureka](https://www.youtube.com/watch?v=OCwZyYH14uw)▶️
 - Logistic Regression and the Perceptron Algorithm: A friendly introduction by Luis Serrano | | (https://www.youtube.com/watch?v=jbluHIgBmBo)▶️
 
-## Decision Tree
+#### Decision Tree
 
 - [StatQuest: Decision Trees](https://www.youtube.com/watch?v=7VeUPuFGJHk)▶️
 - [StatQuest: Decision Trees, Part 2 - Feature Selection and Missing Data](https://www.youtube.com/watch?v=wpNl-JwwplA)▶️
@@ -203,13 +203,13 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - Python | Decision Tree Regression using sklearn | (https://www.geeksforgeeks.org/python-decision-tree-regression-using-sklearn/)📙
 - ML | Logistic Regression v/s Decision Tree Classification | (https://www.geeksforgeeks.org/ml-logistic-regression-v-s-decision-tree-classification/)📙
 
-## Random Forest
+#### Random Forest
 
 - [StatQuest: Random Forests Part 1 - Building, Using and Evaluating](https://www.youtube.com/watch?v=J4Wdy0Wc_xQ)▶️
 - [StatQuest: Random Forests Part 2: Missing data and clustering](https://www.youtube.com/watch?v=nyxTdL_4Q-Q)▶️
 - [Random Forests for Complete Beginners](https://victorzhou.com/blog/intro-to-random-forests/)📙
 
-## Boosting Machine Learning
+#### Boosting Machine Learning
 
 - Boosting Machine Learning Tutorial | Adaptive Boosting, Gradient Boosting, XGBoost | [Edureka](https://www.youtube.com/watch?v=kho6oANGu_A)▶️
 - [AdaBoost, Clearly Explained](https://www.youtube.com/watch?v=LsK-xG1cLYA)▶️
@@ -221,7 +221,7 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - [XGBoost Part 2: XGBoost Trees For Classification](https://www.youtube.com/watch?v=8b1JEDvenQU)▶️
 - [Ensemble methods Sci-kit learn](https://scikit-learn.org/stable/modules/ensemble.html)
 
-## SVM
+#### SVM
 
 - [Support Vector Machines (SVMs): A friendly introduction by Luis Serrano](https://www.youtube.com/watch?v=Lpr__X8zuE8)▶️
 - [Support Vector Machines, Clearly Explained!!! by StatQuest](https://www.youtube.com/watch?v=efR1C6CvhmE)▶️
@@ -232,37 +232,37 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - [Demystifying Support Vector Machines](https://towardsdatascience.com/demystifying-support-vector-machines-8453b39f7368)📙
 - [Support Vector Machine (SVM) - Fun and Easy Machine Learning](https://www.youtube.com/watch?v=Y6RRHw9uN9o)▶️
 
-## Bayes Theorem
+#### Bayes Theorem
 
 - [Bayes theorem, and making probability intuitive](https://www.youtube.com/watch?v=HZGCoVF3YvM)▶️
 - [A friendly introduction to Bayes Theorem and Hidden Markov Models](https://www.youtube.com/watch?v=kqSzLo9fenk)▶️
 - [The Bayesian Trap](https://www.youtube.com/watch?v=R13BD8qKeTg)▶️
 - [Naive Bayes classifier: A friendly approach](https://www.youtube.com/watch?v=Q8l0Vip5YUw)▶️
 
-## K-Nearest Neighbors
+#### K-Nearest Neighbors
 
 - [KNN from Scratch](https://machinelearningmastery.com/tutorial-to-implement-k-nearest-neighbors-in-python-from-scratch/)📙
 - [Machine Learning Basics with the K-Nearest Neighbors Algorithm](https://towardsdatascience.com/machine-learning-basics-with-the-k-nearest-neighbors-algorithm-6a6e71d01761)📙
 
-## K-Means
+#### K-Means
 
 - [StatQuest: K-means clustering](https://www.youtube.com/watch?v=4b5d3muPQmA)▶️
 - [Machine Learning Tutorial Python - 13: K Means Clustering](https://www.youtube.com/watch?v=EItlUEPCIzM)▶️
 - [K Means Clustering Algorithm - K Means Example in Python - Machine Learning Algorithms - Edureka](https://www.youtube.com/watch?v=1XqG0kaJVHY)▶️
 
-## Principal Component Analysis (PCA)
+#### Principal Component Analysis (PCA)
 
 - [StatQuest: PCA main ideas in only 5 minutes!!!](https://www.youtube.com/watch?v=HMOI_lkzW08)▶️
 - [StatQuest: Principal Component Analysis (PCA), Step-by-Step](https://www.youtube.com/watch?v=FgakZw6K1QQ)▶️
 - [Principal Component Analysis (PCA) by Luis Serrano](https://www.youtube.com/watch?v=g-Hb26agBFg)▶️
 
-## Probabilistic Graphical Models
+#### Probabilistic Graphical Models
 
 - [Probabilistic Graphical Models Specialization](https://www.coursera.org/specializations/probabilistic-graphical-models)
 
-## Gradient Descent from Scratch
+#### Gradient Descent from Scratch
 
-### The Best
+##### The Best
 
 - [Linear Regression using Gradient Descent](https://nivu.me/posts/linear-regression-using-gradient-descent)📙
 - [Gradient Descent, Step-by-Step](https://www.youtube.com/watch?v=sDv4f4s2SB8)▶️
@@ -274,7 +274,7 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - [Gradient Descent in Linear Regression - Math](https://www.geeksforgeeks.org/gradient-descent-in-linear-regression/)📙
 - [Neural Network Backpropagation Basics For Dummies](https://www.youtube.com/watch?v=8d6jf7s6_Qs)▶️
 
-### Extra Good Ones
+##### Extra Good Ones
 
 - [3.4: Linear Regression with Gradient Descent - Intelligence and Learning](https://www.youtube.com/watch?v=L-Lsfu4ab74)▶️
 - [3.5: Mathematics of Gradient Descent - Intelligence and Learning](https://www.youtube.com/watch?v=jc2IthslyzM)▶️
@@ -282,23 +282,23 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - [3.5b: Calculus: Chain Rule - Intelligence and Learning](https://www.youtube.com/watch?v=cE6wr0_ad8Y)▶️
 - [3.5c: Calculus: Partial Derivative - Intelligence and Learning](https://www.youtube.com/watch?v=-WVBXXV81R4)▶️
 
-### Vanishing Gradient
+##### Vanishing Gradient
 
 - [Vanishing Gradient Problem](https://www.youtube.com/watch?v=SKMpmAOUa2Q)▶️
 - [How to overcome Vanishing Gradient Problem](https://www.youtube.com/watch?v=puux7KZQfsE)▶️
 
-### How to Handle Local Minima
+##### How to Handle Local Minima
 
 - https://datascience.stackexchange.com/questions/24534/does-gradient-descent-always-converge-to-an-optimum
 - https://datascience.stackexchange.com/questions/18802/does-mlp-always-find-local-minimum
 - https://www.coursera.org/learn/deep-neural-network/lecture/RFANA/the-problem-of-local-optima
 
-## Scikit-learn
+#### Scikit-learn
 
 - [An introduction to machine learning with scikit-learn](https://scikit-learn.org/stable/tutorial/basic/tutorial.html)📙
 - [Python Machine Learning: Scikit-Learn Tutorial](https://www.datacamp.com/community/tutorials/machine-learning-python)
 
-# Deep Learning
+### Deep Learning
 
 - [DEEP BLUEBERRY BOOK](https://mithi.github.io/deep-blueberry/) _This is a tiny and very focused collection of links about deep learning. If you've always wanted to learn deep learning stuff but don't know where to start, you might have stumbled upon the right place!_
 - [6.S191: Introduction to Deep Learning (2019)](http://introtodeeplearning.com/2019/)
@@ -311,17 +311,17 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
   - [Deep Learning Lectures (YouTube)](https://www.youtube.com/playlist?list=PLrAXtmErZgOeiKm4sgNOknGvNjby9efdf)
 - [Deep Learning in Tamil](https://www.youtube.com/channel/UC2YVnH6aMky1SMdmlo5S9-A)
 
-### Deep Leraning Books
+##### Deep Leraning Books
 
 - [The Deep Learning Textbook from Ian Goodfellow, Yoshua Bengio, and Aaron Courville](http://www.deeplearningbook.org/)
 - [Neural Networks And Deep Learning by Michael Nielsen](http://neuralnetworksanddeeplearning.com/)
 - [Grokking Deep Learning by Andrew Trask](https://www.manning.com/books/grokking-deep-learning)
 
-### Deep Lerning Papers
+##### Deep Lerning Papers
 
 - [Deep Learning Papers Reading Roadmap](https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap)
 
-## NN
+#### NN
 
 - [A friendly introduction to Deep Learning and Neural Networks](https://www.youtube.com/watch?v=BR9h47Jtqyw)▶️
 - [Machine Learning for Beginners: An Introduction to Neural Networks](https://victorzhou.com/blog/intro-to-neural-networks/)📙 _A simple explanation of how they work and how to implement one from scratch in Python._
@@ -332,13 +332,13 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
   - [Supporting code for short YouTube series Neural Networks Demystified.](https://github.com/stephencwelch/Neural-Networks-Demystified)
 - [Neural networks Series by 3Blue1Brows](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)▶️
 
-## Computer Vision
+#### Computer Vision
 
 - [CS131 Computer Vision: Foundations and Applications Fall 2019](http://vision.stanford.edu/teaching/cs131_fall1920/index.html)
 - [CS231A: Computer Vision, From 3D Reconstruction to Recognition Winter 2018](http://web.stanford.edu/class/cs231a/)
 - [CS231n Convolutional Neural Networks for Visual Recognition](https://cs231n.github.io/)
 
-### CNN
+##### CNN
 
 - [CS231n: Convolutional Neural Networks for Visual Recognition Spring 2019](http://cs231n.stanford.edu/)
 - [CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io/)
@@ -351,9 +351,9 @@ _Note: Below you can find the best lectures for popular Machine Learning Algorit
 - [Intuitive understanding of 1D, 2D, and 3D Convolutions in Convolutional Neural Networks](https://stackoverflow.com/questions/42883547/intuitive-understanding-of-1d-2d-and-3d-convolutions-in-convolutional-neural-n)
 - [CNN Explainer](https://github.com/poloclub/cnn-explainer)_An interactive visualization system designed to help non-experts learn about Convolutional Neural Networks (CNNs)_
 
-### Object Detection
+##### Object Detection
 
-#### [Evolution Of Object Detection Networks by Cogneethi](https://www.youtube.com/playlist?list=PL1GQaVhO4f_jLxOokW7CS5kY_J1t1T17S)
+###### [Evolution Of Object Detection Networks by Cogneethi](https://www.youtube.com/playlist?list=PL1GQaVhO4f_jLxOokW7CS5kY_J1t1T17S)
 _Deep-dive tutorial on Object Detection. Intuition lectures on topics ranging from Classical CV techniques like HOG, SIFT to Convolutional Neural Network based techniques like Overfeat, Faster RCNN etc. You will learn how the ideas have evolved from some of the earliest papers to current ones. 
 And hence the name Evolution of Object Detection Networks._
 
@@ -382,16 +382,16 @@ And hence the name Evolution of Object Detection Networks._
 - Code samples
   - [YOLO-Object-Counting-API](https://github.com/tugot17/YOLO-Object-Counting-API)
 
-#### 3D Object Detection
+###### 3D Object Detection
 
 - Announcing the Objectron Dataset | Google AI Blog | (https://ai.googleblog.com/2020/11/announcing-objectron-dataset.html)
 - MediaPipe Objectron | Objectron (3D Object Detection) | (https://google.github.io/mediapipe/solutions/objectron.html)
 
-### Image Segmentation
+##### Image Segmentation
 
 - [Computer Vision Tutorial: A Step-by-Step Introduction to Image Segmentation Techniques (Part 1)](https://www.analyticsvidhya.com/blog/2019/04/introduction-image-segmentation-techniques-python/)
 
-### GANs
+##### GANs
 
 - [A Friendly Introduction to Generative Adversarial Networks (GANs) by Luis Serrano](https://www.youtube.com/watch?v=8L11aMN5KY8&ab_channel=Serrano.Academy)
 - [Generative Adversarial Networks (GANs) by Ahlad Kumar](https://www.youtube.com/playlist?list=PLdxQ7SoCLQAMGgQAIAcyRevM8VvygTpCu)
@@ -401,17 +401,17 @@ And hence the name Evolution of Object Detection Networks._
 - [Generative Adversarial Networks (GANs) in 50 lines of code (PyTorch)](https://medium.com/@devnag/generative-adversarial-networks-gans-in-50-lines-of-code-pytorch-e81b79659e3f)
 - [Generative Models](https://openai.com/blog/generative-models/)
 
-#### Style Transfer
+###### Style Transfer
 
 - [TensorFlow CNN for fast style transfer ⚡🖥🎨🖼](https://github.com/lengstrom/fast-style-transfer)
 
-## NLP
+#### NLP
 
 - [CS224n: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/)
 - [NLP and The Reformer](https://www.youtube.com/watch?v=rNG_hpSyZcE)
 - [The Illustrated Word2vec](https://jalammar.github.io/illustrated-word2vec/)
 
-### RNN
+##### RNN
 
 - [Illustrated Guide to Recurrent Neural Networks: Understanding the Intuition](https://www.youtube.com/watch?v=LHXXI4-IEns)
 - [Anyone Can Learn To Code an LSTM-RNN in Python (Part 1: RNN)](https://iamtrask.github.io/2015/11/15/anyone-can-code-lstm/) _Baby steps to your neural network's first memories._
@@ -421,15 +421,15 @@ And hence the name Evolution of Object Detection Networks._
 - [Visualizing memorization in RNNs by Distill](https://distill.pub/2019/memorization-in-rnns/) _Inspecting gradient magnitudes in context can be a powerful tool to see when recurrent units use short-term or long-term contextual understanding._
 - [Deep Learning for NLP: ANNs, RNNs and LSTMs explained!](https://www.kdnuggets.com/2019/08/deep-learning-nlp-explained.html)
 
-### LSTM
+##### LSTM
 
 - [Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
 - [LSTM implementation explained](https://apaszke.github.io/lstm-explained.html)
 - [A Gentle Introduction to LSTM Autoencoders](https://machinelearningmastery.com/lstm-autoencoders/)
 
 
-### Transformers and Self Attention
-#### Visual Guide to Transformer Neural Networks (Highly Recommended)
+##### Transformers and Self Attention
+###### Visual Guide to Transformer Neural Networks (Highly Recommended)
 
 - [Part 1 -  Position Embeddings](https://www.youtube.com/watch?v=dichIcUZfOw&ab_channel=Hedu-MathofIntelligence)
 - [Part 2 -  Multi-Head & Self Attention](https://www.youtube.com/watch?v=mMa2PmYJlCo&ab_channel=Hedu-MathofIntelligence)
@@ -444,7 +444,7 @@ And hence the name Evolution of Object Detection Networks._
 - [A comprehensive overview of Transformer variants.](https://arxiv.org/abs/2106.04554)
 - [How to become an NLP & Transformer Model Guru](https://www.linkedin.com/pulse/how-become-transformer-model-guru-denis-rothman/)
 - [[MASTERCLASS] Transformers | Attention Models](https://youtu.be/N7u13zO8DPw)
-### BERT
+##### BERT
 
 - [Explaining BERT Simply Using Sketches](https://mlwhiz.medium.com/explaining-bert-simply-using-sketches-ba30f6f0c8cb)
 - [A Visual Guide to Using BERT for the First Time](https://jalammar.github.io/a-visual-guide-to-using-bert-for-the-first-time/)
@@ -452,11 +452,11 @@ And hence the name Evolution of Object Detection Networks._
 - [BERT Explained: State of the art language model for NLP](https://towardsdatascience.com/bert-explained-state-of-the-art-language-model-for-nlp-f8b21a9b6270)
 - [BioBERT, a language representation model for biomedical domain, especially designed for biomedical text mining tasks such as biomedical named entity recognition, relation extraction, question answering, etc](https://github.com/dmis-lab/biobert)
 
-### GPT
+##### GPT
 
 - [The Illustrated GPT-2 (Visualizing Transformer Language Models)](https://jalammar.github.io/illustrated-gpt2/)
 
-## Reinforcement Learning
+#### Reinforcement Learning
 
 - [Deep Reinforcement Learning Course 🕹️](https://simoninithomas.github.io/Deep_reinforcement_learning_Course/) _A Free course in Deep Reinforcement Learning from beginner to expert._
 - [Implementation of Reinforcement Learning Algorithms. Python, OpenAI Gym, Tensorflow. Exercises and Solutions to accompany Sutton's Book and David Silver's course.](https://github.com/dennybritz/reinforcement-learning)
@@ -470,7 +470,7 @@ And hence the name Evolution of Object Detection Networks._
 - [BOOK: Reinforcement Learning - An Introduction by Sutton and Barto](https://drive.google.com/open?id=1lsBhr8H_PVnyidewtqduvV4b8wcsnAiH)
 - [BOOK: Deep Reinforcement Learning Hands On by Maxim Lapan](https://drive.google.com/open?id=1YJUTUsDy2jQ_du-eoExQkk0miCT2NPRm)
 
-## PyTorch
+#### PyTorch
 
 - [Udacity : Deep Learning with PyTorch](https://classroom.udacity.com/courses/ud188)
 - [Deep Learning (PyTorch) : Code](https://github.com/udacity/deep-learning-v2-pytorch)
@@ -480,7 +480,7 @@ And hence the name Evolution of Object Detection Networks._
   - [Supporting Code](https://github.com/hunkim/PyTorchZeroToAll)
   - [Slides](https://drive.google.com/drive/folders/0B41Zbb4c8HVyUndGdGdJSXd5d3M)
 
-## TensorFlow
+#### TensorFlow
 
 - [Introduction to TensorFlow 2.0: Easier for beginners, and more powerful for experts (TF World '19)](https://www.youtube.com/watch?v=5ECD8J3dvDQ)
 - [TensorFlow Lite: Solution for running ML on-device (TF World '19)](https://www.youtube.com/watch?v=0SpZy7iouFU)
@@ -490,38 +490,38 @@ And hence the name Evolution of Object Detection Networks._
 - [How To Run TensorFlow Lite on Raspberry Pi for Object Detection](https://www.youtube.com/watch?v=aimSGOAUI8Y)
 - How computers learn to recognize objects instantly | Joseph Redmon | (https://www.youtube.com/watch?v=Cgxsv1riJhI)
 
-### TensorFlow Courses
+##### TensorFlow Courses
 
 - [Intro to TensorFlow for Deep Learning](https://classroom.udacity.com/courses/ud187)
 - [TensorFlow in Practice Specialization : Coursera](https://www.coursera.org/specializations/tensorflow-in-practice)
 - [TensorFlow: Data and Deployment Specialization : Coursera](https://www.coursera.org/specializations/tensorflow-data-and-deployment)
 
-### PyTorch Vs TensorFlow
+##### PyTorch Vs TensorFlow
 
 - [Why is PyTorch becoming so popular among machine learning engineers?](https://www.quora.com/Why-is-PyTorch-becoming-so-popular-among-machine-learning-engineers)
 
-## Transfer Learning
+#### Transfer Learning
 
 - [Transfer Learning with Keras and Deep Learning](https://www.pyimagesearch.com/2019/05/20/transfer-learning-with-keras-and-deep-learning/)
 - [A Comprehensive Hands-on Guide to Transfer Learning with Real-World Applications in Deep Learning](https://towardsdatascience.com/a-comprehensive-hands-on-guide-to-transfer-learning-with-real-world-applications-in-deep-learning-212bf3b2f27a)
 - [TensorFlow Core Tutorials](https://www.tensorflow.org/tutorials)
 
-## Deploy Models
+#### Deploy Models
 
 - [Machine Learning in 5 Minutes: How to deploy a ML model (SurveyMonkey Engineer explains)](https://www.youtube.com/watch?v=XsD2u7hAwI8)
 - [Deploy Machine Learning Models with Django](https://www.deploymachinelearning.com/)
 - [MlFlow - An open source platform for the machine learning lifecycle](https://mlflow.org/)
 - [TensorFlow: Data and Deployment Specialization](https://www.coursera.org/specializations/tensorflow-data-and-deployment)
 
-## MlOps
+#### MlOps
 
 - [MLOps Primer - 2021 A collection of resources to learn about MLOps.](https://elvissaravia.substack.com/p/mlops-primer-2021)
-## Code
+#### Code
 
 - [codebasics/py](https://github.com/codebasics/py)
 - [Google Codelabs](https://codelabs.developers.google.com/)
 
-## CheatSheets
+#### CheatSheets
 
 - [Artificial Intelligence](https://stanford.edu/~shervine/teaching/cs-221/)
 - [Machine Learning](https://stanford.edu/~shervine/teaching/cs-229/)
@@ -535,17 +535,17 @@ And hence the name Evolution of Object Detection Networks._
 - [Ordinary Differential Equations for Engineers](https://stanford.edu/~shervine/teaching/cme-102/cheatsheet-first-ode)
 
 
-## Edge ML Kits
+#### Edge ML Kits
 
 - [Nvidia Jetson Nano Developer Kit](https://developer.nvidia.com/embedded/jetson-nano-developer-kit)
 - [Intel® Neural Compute Stick 2 (Intel® NCS2)](https://software.intel.com/en-us/neural-compute-stick)
 - [Coral](https://coral.ai/)
 
-## Data Science Competitions
+#### Data Science Competitions
 
 - [Kaggle](https://www.kaggle.com/)
 
-## Important Youtube🎬 Channels in the field of AI/ML/RL/DS
+#### Important Youtube🎬 Channels in the field of AI/ML/RL/DS
 
 - [3Blue1Brown](https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw)
 - [StatQuest with Josh Starmer](https://www.youtube.com/user/joshstarmer)
@@ -575,7 +575,7 @@ And hence the name Evolution of Object Detection Networks._
 - [Abhishek Thakur](https://www.youtube.com/user/abhisheksvnit)
 - [The Coding Train](https://www.youtube.com/user/shiffman)
 
-## Reference
+#### Reference
 
 - [🖥️ HOW TO GET STARTED WITH MACHINE LEARNING!](https://www.youtube.com/watch?v=I74ymkoNTnw)
 - [My Self-Created Artificial Intelligence Masters Degree](https://hackernoon.com/my-self-created-ai-masters-degree-ddc7aae92d0e)

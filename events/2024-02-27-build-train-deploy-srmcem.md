@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/27-Feb-2024 AI Workshop at SRMCEM/"
 ---
 
-## Build, Train & Deploy Workshop
+# Build, Train & Deploy Workshop
 
-### Summary:
+## Summary
 
 The "Build, Train & Deploy" workshop, hosted by TFUG Lucknow and collaborated by LUCKNOW AI LABS, provided a deep dive into the world of
 AI and ML, ranging from basic neural networks to advanced generative AI models. This event offered a comprehensive

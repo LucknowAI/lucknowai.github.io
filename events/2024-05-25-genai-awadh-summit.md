@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/25-May-2024 GenAI Awadh/"
 ---
 
-## Gen AI Awadh Summit 2024
+# Gen AI Awadh Summit 2024
 
-### Summary:
+## Summary
 
 The Gen AI Awadh Summit, held on May 25, 2024, brought together tech enthusiasts, industry experts, and innovators at the Centre for Advanced Studies, Dr. APJ Abdul Kalam Technical University in Lucknow, India. Organized by TFUG Lucknow and supported by Hunto AI, the summit delved into the latest advancements in artificial intelligence with a special focus on generative AI. The event featured a series of keynotes, workshops, and a hackathon, showcasing AI's transformative impact across industries.
 

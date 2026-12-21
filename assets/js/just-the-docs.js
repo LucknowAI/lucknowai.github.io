@@ -125,6 +125,12 @@ function initSearch() {
       });
 
       searchLoaded(index, docs);
+      // The visitor may have focused or typed in the box while the index loaded:
+      // the focus handler re-runs the search with whatever is in the box now.
+      var searchInput = document.getElementById('search-input');
+      if (searchInput && document.activeElement === searchInput) {
+        searchInput.dispatchEvent(new Event('focus'));
+      }
     } else {
       console.log('Error loading ajax request. Request status:' + request.status);
     }
@@ -562,9 +568,28 @@ jtd.onReady(function(){
     scrollNav();
   }
   {%- if site.search_enabled != false %}
-  initSearch();
+  initSearchOnFirstUse();
   {%- endif %}
 });
+
+// The search index and lunr are most of what a page downloads, and most visitors
+// never search, so they load the first time someone uses the search box.
+function initSearchOnFirstUse() {
+  var searchInput = document.getElementById('search-input');
+  if (!searchInput) return;
+  var started = false;
+  function start() {
+    if (started) return;
+    started = true;
+    var script = document.createElement('script');
+    script.src = '{{ "/assets/js/vendor/lunr.min.js" | relative_url }}';
+    script.onload = initSearch;
+    script.onerror = function () { console.log('Search could not load lunr.'); };
+    document.head.appendChild(script);
+  }
+  jtd.addEvent(searchInput, 'focus', start);
+  jtd.addEvent(searchInput, 'pointerdown', start);
+}
 
 // Copy button on code
 

@@ -36,9 +36,7 @@
     </script>
   {% endif %}
 
-  {% if site.search_enabled != false %}
-    <script src="{{ '/assets/js/vendor/lunr.min.js' | relative_url }}"></script>
-  {% endif %}
+  {%- comment -%} lunr and the search index load when the search box is first used (assets/js/just-the-docs.js). {%- endcomment %}
 
   <script src="{{ '/assets/js/just-the-docs.js' | relative_url }}"></script>
 

@@ -2,7 +2,7 @@
 
 Source of [lucknowai.github.io](https://lucknowai.github.io), the website of Lucknow AI Labs, Chapter 1 of [UPAI Labs](https://upailabs.org).
 
-It is a [Jekyll](https://jekyllrb.com/) site using the [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (version 0.6.2; its files are in `_layouts`, `_includes` and `_sass`). GitHub Pages builds and publishes it automatically from the `main` branch.
+It is a [Jekyll](https://jekyllrb.com/) site using the [Just the Docs](https://github.com/just-the-docs/just-the-docs) theme (version 0.6.2; its files are in `_layouts`, `_includes` and `_sass`). GitHub Pages builds and publishes it automatically from the `main` branch—no Node or React build step is used.
 
 ## Run it on your computer
 
@@ -130,5 +130,8 @@ Pages moved to shorter addresses in November 2026. Each page lists its old addre
 Every pull request runs [Site check](.github/workflows/site-check.yml): it builds the site with the GitHub Pages gems and checks every internal link and image. Please make sure it passes before merging.
 
 ## Contributing
+
+- **Keep it Jekyll-only:** The site is built directly by GitHub Pages using Jekyll, Just the Docs, Markdown, and YAML (`_data/`). Please do not introduce a Node, React, or Vite build step.
+- **UI and layout changes:** If you want to improve styling, responsiveness, or mobile navigation, update the existing Sass and template files (`_sass/custom/custom.scss`, `_sass/color_schemes/lai.scss`, `_includes/lai/`, and `_config.yml`) rather than replacing the framework.
 
 Open an issue or a pull request. Everyone taking part follows our [code of conduct](https://lucknowai.github.io/code-of-conduct/). Questions: [hello@upailabs.org](mailto:hello@upailabs.org).

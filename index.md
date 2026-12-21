@@ -37,7 +37,7 @@ permalink: /
 </section>
 
 <ul class="lai-stats" aria-label="Lucknow AI Labs in numbers">
-  <li><span class="lai-stat-number">{{ site.data.projects.active | size }}</span><span class="lai-stat-label">active open-source projects</span></li>
+  <li><span class="lai-stat-number">{{ site.data.projects.active | size }}</span><span class="lai-stat-label">open-source projects</span></li>
   <li><span class="lai-stat-number">{{ n_papers }}</span><span class="lai-stat-label">paper reading sessions</span></li>
   <li><span class="lai-stat-number">{{ n_hackathons }}</span><span class="lai-stat-label">hackathons</span></li>
   <li><span class="lai-stat-number">{{ n_events }}</span><span class="lai-stat-label">events since November 2023</span></li>

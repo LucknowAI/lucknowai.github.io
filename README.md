@@ -131,4 +131,7 @@ Every pull request runs [Site check](.github/workflows/site-check.yml): it build
 
 ## Contributing
 
+- **Keep it Jekyll-only:** The site is built directly by GitHub Pages using Jekyll, Just the Docs, Markdown, and YAML (`_data/`). Please do not introduce a Node, React, or Vite build step.
+- **UI and layout changes:** If you want to improve styling, responsiveness, or mobile navigation, update the existing Sass and template files (`_sass/custom/custom.scss`, `_sass/color_schemes/lai.scss`, `_includes/lai/`, and `_config.yml`) rather than replacing the framework.
+
 Open an issue or a pull request. Everyone taking part follows our [code of conduct](https://lucknowai.github.io/code-of-conduct/). Questions: [hello@upailabs.org](mailto:hello@upailabs.org).

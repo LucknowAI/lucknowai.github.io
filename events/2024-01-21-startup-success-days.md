@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/21-Jan-24-Startup_Success_days_GdgLko/"
 ---
 
-## Startup Success Days India
+# Startup Success Days India
 
-### Summary:
+## Summary
 
 Startup Success Days India, organized by GDG Lucknow in partnership with TFUG Lucknow, was a pivotal event held at
 Club Orchid, Lucknow. This event series was crafted to unite Founders, Developers, Mentors, VCs, Industry leaders,

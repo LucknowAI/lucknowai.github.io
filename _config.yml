@@ -60,9 +60,6 @@ search:
 enable_copy_code_button: true
 heading_anchors: true
 
-mermaid:
-  version: "9.1.6"
-
 # Links at the top right of every page
 aux_links:
   "UPAI Labs":

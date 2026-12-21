@@ -1,6 +1,6 @@
 <div style="text-align: center;">
 
-  <h1>🚀 AI-Career-Toolkit</h1>
+  <h3>🚀 AI-Career-Toolkit</h3>
 
   <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="GitHub license" />
   <a href="http://makeapullrequest.com">
@@ -15,7 +15,7 @@
 </div>
 
 
-## 🌟 What's Inside
+#### 🌟 What's Inside
 
 - 📝 **Resume Templates**: Tailored for AI/ML roles
 - 💼 **Portfolio Project Ideas**: Inspire your next showcase project
@@ -26,7 +26,7 @@
 
 
 
-# Resume Templates
+### Resume Templates
 
 | Repository | Description | Stars | Last Updated |
 |------------|-------------|-------|--------------|
@@ -47,15 +47,15 @@
 
 
 
-## 🎯 Our Mission
+#### 🎯 Our Mission
 
 To empower the next generation of AI professionals with practical tools, templates, and knowledge to stand out in a competitive job market.
 
-## 🤝 Contributing
+#### 🤝 Contributing
 
 We welcome contributions! Whether you're sharing your success story, a helpful resource, or improving existing content, your input helps the community grow.
 
-## 📚 Start Your AI Career Journey
+#### 📚 Start Your AI Career Journey
 
 Explore the toolkit, build your skills, and take the next step in your AI career. Your future in AI starts here!
 

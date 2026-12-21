@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/13-Jan-2024-Jaime_voice _assistant/"
 ---
 
-## The Jamie AI Voice Assistant Online Meetup
+# The Jamie AI Voice Assistant Online Meetup
 
-### Summary:
+## Summary
 
 The Jamie AI Voice Assistant Online Meetup, a collaborative effort between Lucknow AI lab and TFUG Lucknow, highlighted
 an innovative venture to enhance digital accessibility through AI. This online event, held on January 13, 2024, via

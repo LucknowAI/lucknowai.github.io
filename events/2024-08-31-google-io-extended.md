@@ -10,9 +10,9 @@ redirect_from:
   - "/docs/layout/Events & Meetups/31-Aug-2024 Google IO Extend/"
 ---
 
-## Google I/O Extended Lucknow 2023
+# Google I/O Extended Lucknow 2024
 
-### Summary:
+## Summary
 
 The Google I/O Extended event in Lucknow took place at Integral University on Kursi Road, offering a platform for developers, designers, and tech enthusiasts to gather, learn, and exchange insights on the latest trends in technology. The event was packed with engaging sessions from expert speakers, interactive activities, and plenty of networking opportunities. Here’s a comprehensive overview of the event highlights and key takeaways.
 

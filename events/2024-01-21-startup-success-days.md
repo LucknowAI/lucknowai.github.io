@@ -10,7 +10,7 @@ redirect_from:
   - "/docs/layout/Events & Meetups/21-Jan-24-Startup_Success_days_GdgLko/"
 ---
 
-## Startup Success Days India
+# Startup Success Days India
 
 ## Summary
 
